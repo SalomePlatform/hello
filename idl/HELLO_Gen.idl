@@ -60,7 +60,7 @@ module HELLO_ORB
       \return operation status
      */
     status hello( in string name )
-      raises (SALOME_CMOD::SALOME_Exception);
+      raises (SALOME::SALOME_Exception);
 
     /*!
       \brief Say goodbye to \a name
@@ -68,7 +68,7 @@ module HELLO_ORB
       \return operation status
      */
     status goodbye( in string name )
-      raises (SALOME_CMOD::SALOME_Exception);
+      raises (SALOME::SALOME_Exception);
 
     /*!
       \brief Copy or move objects to the specified position
